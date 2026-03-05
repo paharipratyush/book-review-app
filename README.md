@@ -1,5 +1,6 @@
 # Book Review App
 
+# 3 TIER Deployment on Azure done by PRATYUSH PAHARI, Group 4, DMI Cohort 2.
 ## Overview
 
 **Book Review App** is a modern, full-stack **three-tier web application** that allows users to browse books, read reviews, and submit their own. It demonstrates clean separation of concerns between frontend and backend, and is ideal for hands-on DevOps and cloud deployment practices.
